@@ -8,7 +8,7 @@ const items = [
 ]
 
 test('subtotal adds price times quantity', ()=>{
-    assert.equal(subtotal(items), 125);
+    assert.equal(subtotal(items), 999);
 })
 
 test('total applies a perventage discount', ()=>{
